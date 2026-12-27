@@ -1,0 +1,40 @@
+{
+    "dataset": "CIFAR100",
+    "split": "official_test",
+    "test_images": 10000,
+    "methods": [
+        "ER",
+        "Uniform_KD",
+        "AFAMR_KD"
+    ],
+    "seeds": [
+        42,
+        123,
+        456,
+        789,
+        1024
+    ],
+    "noise_levels": [
+        0,
+        10,
+        20,
+        30,
+        40
+    ],
+    "memory": 500,
+    "training_replay_augmentation": true,
+    "test_augmentation": false,
+    "architecture": "CIFAR_ResNet18",
+    "classes": 100,
+    "tasks": 10,
+    "primary_metric": "Accuracy",
+    "primary_comparison": "AFAMR_KD vs Uniform_KD at 0 percent noise",
+    "secondary_metrics": [
+        "Macro_Precision",
+        "Macro_Recall",
+        "Macro_F1",
+        "Old_Task_Accuracy",
+        "Latest_Task_Accuracy"
+    ],
+    "version": 1
+}

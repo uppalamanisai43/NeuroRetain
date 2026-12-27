@@ -1,0 +1,18 @@
+{
+    "seed": 42,
+    "epochs": 5,
+    "batch": 128,
+    "replay": 64,
+    "capacity": 500,
+    "lr": 0.03,
+    "temperature": 2.0,
+    "methods": [
+        "ER",
+        "Uniform_KD",
+        "AFAMR_KD"
+    ],
+    "kd_weight": 1.0,
+    "feature_weight": 0.0,
+    "replay_weight": 0.5,
+    "version": 1
+}

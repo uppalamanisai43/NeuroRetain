@@ -1,0 +1,21 @@
+{"time": "2026-12-20T11:39:27.882054+00:00", "event": "start", "completed": 0, "device": "cpu"}
+{"time": "2026-12-20T11:39:28.074204+00:00", "event": "epoch", "task": 1, "epoch": 1, "loss": 2.303738594055176, "max_grad_norm": 0.21164947748184204, "lr": 0.05}
+{"time": "2026-12-20T11:39:28.572010+00:00", "event": "evaluated", "task": 1, "accuracy": 0.1, "forgetting": 0.0, "total_bytes": 312400}
+{"time": "2026-12-20T11:39:28.800033+00:00", "event": "epoch", "task": 2, "epoch": 1, "loss": 5.993845405578614, "max_grad_norm": 0.31152158975601196, "lr": 0.04877886008156409}
+{"time": "2026-12-20T11:39:29.309166+00:00", "event": "evaluated", "task": 2, "accuracy": 0.05, "forgetting": 0.0, "total_bytes": 628800}
+{"time": "2026-12-20T11:39:29.571640+00:00", "event": "epoch", "task": 3, "epoch": 1, "loss": 6.80657096862793, "max_grad_norm": 0.39717021584510803, "lr": 0.04523497400965494}
+{"time": "2026-12-20T11:39:30.508215+00:00", "event": "evaluated", "task": 3, "accuracy": 0.03333333333333333, "forgetting": 0.05, "total_bytes": 632800}
+{"time": "2026-12-20T11:39:30.733393+00:00", "event": "epoch", "task": 4, "epoch": 1, "loss": 7.394245243072509, "max_grad_norm": 0.48384901881217957, "lr": 0.03971524204469721}
+{"time": "2026-12-20T11:39:31.642252+00:00", "event": "evaluated", "task": 4, "accuracy": 0.025, "forgetting": 0.03333333333333333, "total_bytes": 636800}
+{"time": "2026-12-20T11:39:31.865877+00:00", "event": "epoch", "task": 5, "epoch": 1, "loss": 7.824716529846191, "max_grad_norm": 0.5048462748527527, "lr": 0.03275997400965494}
+{"time": "2026-12-20T11:39:32.900940+00:00", "event": "evaluated", "task": 5, "accuracy": 0.02, "forgetting": 0.025, "total_bytes": 640800}
+{"time": "2026-12-20T11:39:33.110627+00:00", "event": "epoch", "task": 6, "epoch": 1, "loss": 8.182527542114258, "max_grad_norm": 0.5824921727180481, "lr": 0.02505}
+{"time": "2026-12-20T11:39:34.062908+00:00", "event": "evaluated", "task": 6, "accuracy": 0.02, "forgetting": 0.04, "total_bytes": 644800}
+{"time": "2026-12-20T11:39:34.306492+00:00", "event": "epoch", "task": 7, "epoch": 1, "loss": 8.501987915039063, "max_grad_norm": 0.6364705562591553, "lr": 0.017340025990345065}
+{"time": "2026-12-20T11:39:35.295468+00:00", "event": "evaluated", "task": 7, "accuracy": 0.014285714285714287, "forgetting": 0.03666666666666667, "total_bytes": 648800}
+{"time": "2026-12-20T11:39:35.706688+00:00", "event": "epoch", "task": 8, "epoch": 1, "loss": 8.747055854797363, "max_grad_norm": 0.7423818111419678, "lr": 0.010384757955302798}
+{"time": "2026-12-20T11:39:36.931501+00:00", "event": "evaluated", "task": 8, "accuracy": 0.0125, "forgetting": 0.03142857142857143, "total_bytes": 652800}
+{"time": "2026-12-20T11:39:37.167221+00:00", "event": "epoch", "task": 9, "epoch": 1, "loss": 9.008450775146484, "max_grad_norm": 0.6743562817573547, "lr": 0.004865025990345065}
+{"time": "2026-12-20T11:39:38.329100+00:00", "event": "evaluated", "task": 9, "accuracy": 0.011111111111111112, "forgetting": 0.0275, "total_bytes": 656800}
+{"time": "2026-12-20T11:39:38.606079+00:00", "event": "epoch", "task": 10, "epoch": 1, "loss": 9.196607360839844, "max_grad_norm": 0.6035619974136353, "lr": 0.0013211399184359196}
+{"time": "2026-12-20T11:39:39.959127+00:00", "event": "evaluated", "task": 10, "accuracy": 0.008, "forgetting": 0.02888888888888889, "total_bytes": 660800}

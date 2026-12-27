@@ -1,0 +1,18 @@
+{
+    "seeds": [
+        42,
+        123,
+        456,
+        789,
+        1024
+    ],
+    "memory": 500,
+    "epochs": 3,
+    "batch_size": 64,
+    "replay_batch_size": 32,
+    "learning_rate": 0.001,
+    "ewc_lambda": 1000.0,
+    "fisher_samples": 512,
+    "der_alpha": 0.5,
+    "der_beta": 0.5
+}

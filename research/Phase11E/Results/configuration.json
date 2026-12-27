@@ -1,0 +1,26 @@
+{
+    "dataset": "CIFAR100",
+    "evaluation": "validation_only",
+    "seed": 42,
+    "methods": [
+        "AFAMR_Dynamic",
+        "Uniform_Dynamic"
+    ],
+    "strategies": [
+        "Original",
+        "Bias_Correction",
+        "Balanced_Classifier",
+        "Combined"
+    ],
+    "memory_capacity": 500,
+    "classifier_epochs": 20,
+    "classifier_lr": 0.01,
+    "classifier_batch": 100,
+    "bias_shift": 1.5040773967762742,
+    "backbone_frozen": true,
+    "checkpoint_hashes": {
+        "AFAMR_Dynamic": "d2ce6292f9dddba4ebef7ed753a477ed0d22e5ea259e4a28afaf2b7f2df1f6cc",
+        "Uniform_Dynamic": "4c53624668f9f7b20beb69fb5392f06eb1149eb2c40d390b2e7a4edb744f844c"
+    },
+    "version": 1
+}

@@ -1,0 +1,10 @@
+{
+    "recovery_version": 2,
+    "algorithm": "DER++",
+    "learning_rate": 0.005,
+    "mixed_precision": false,
+    "gradient_scaling": false,
+    "gradient_clipping": 1.0,
+    "checkpoint_suffix": "_stable_v2",
+    "reason": "Non-finite DER++ loss during Task 2"
+}

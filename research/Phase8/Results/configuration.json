@@ -1,0 +1,26 @@
+{
+    "dataset": "CIFAR10",
+    "model": "CIFAR_ResNet18",
+    "methods": [
+        "ER",
+        "DER++",
+        "AFAMR_V2"
+    ],
+    "seeds": [
+        42,
+        123,
+        456,
+        789,
+        1024
+    ],
+    "epochs": 10,
+    "batch_size": 128,
+    "replay_size": 64,
+    "memory": 500,
+    "lr": 0.05,
+    "der_alpha": 0.5,
+    "der_beta": 0.5,
+    "update_frequency": 50,
+    "protocol_version": 1,
+    "split_seed": 42
+}

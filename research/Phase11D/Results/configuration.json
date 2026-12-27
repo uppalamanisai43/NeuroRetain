@@ -1,0 +1,40 @@
+{
+    "dataset": "CIFAR100",
+    "architecture": "ResNet18",
+    "seed": 42,
+    "variants": {
+        "AFAMR_Original": {
+            "adaptive": true,
+            "weight": 0.5
+        },
+        "AFAMR_Balanced": {
+            "adaptive": true,
+            "weight": 1.0
+        },
+        "AFAMR_Strong": {
+            "adaptive": true,
+            "weight": 2.0
+        },
+        "AFAMR_Dynamic": {
+            "adaptive": true,
+            "weight": "dynamic"
+        },
+        "Uniform_Dynamic": {
+            "adaptive": false,
+            "weight": "dynamic"
+        }
+    },
+    "memory_capacity": 500,
+    "epochs": 5,
+    "tasks": 10,
+    "batch_size": 128,
+    "replay_size": 64,
+    "learning_rate": 0.03,
+    "temperature": 2.0,
+    "knowledge_distillation": true,
+    "replay_augmentation": true,
+    "feature_preservation": false,
+    "evaluation": "validation_only",
+    "original_source_sha256": "16d761ad122948e787415a64f00a9c9b7694547030b4669950971beb6e2a9969",
+    "version": 1
+}

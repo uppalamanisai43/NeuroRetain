@@ -1,0 +1,27 @@
+{
+    "dataset": "CIFAR100",
+    "architecture": "ResNet18",
+    "seeds": [
+        42,
+        123,
+        456,
+        789,
+        1024
+    ],
+    "methods": [
+        "ER",
+        "Uniform_KD",
+        "AFAMR_KD"
+    ],
+    "tasks": 10,
+    "classes_per_task": 10,
+    "epochs": 5,
+    "batch_size": 128,
+    "replay_size": 64,
+    "memory": 500,
+    "learning_rate": 0.03,
+    "temperature": 2.0,
+    "evaluation": "validation",
+    "original_source_sha256": "8eff71b34364ec3c75dde9c915462174dd18c7ac08ffa99aede667ea8335a7f8",
+    "version": 1
+}

@@ -1,0 +1,532 @@
+[
+  {
+    "task": 1,
+    "scores": [
+      0.99
+    ],
+    "losses": [
+      0.5997272364298503,
+      0.3155978453159332
+    ],
+    "max_grad_norms": [
+      0.7015074491500854,
+      0.7354421615600586
+    ],
+    "train_count": 300,
+    "train_seconds": 0.1290556000021752,
+    "optimizer_bytes": 938024,
+    "gpu_peak_bytes": 0,
+    "memory": {
+      "counts": {},
+      "priorities": [],
+      "items": 0,
+      "bytes": 0,
+      "breakdown": {}
+    },
+    "teacher_bytes": 0,
+    "regularizer_bytes": 0,
+    "prototype_bytes": 0,
+    "total_bytes": 0,
+    "model_bytes": 469000,
+    "replay_seconds": 0.0,
+    "replayed": 0,
+    "class_accuracy": {
+      "0": 0.99,
+      "1": 0.99
+    },
+    "macro_f1": 0.99,
+    "latency_ms": 0.02317550000952906,
+    "confusion": [
+      [
+        99,
+        1
+      ],
+      [
+        1,
+        99
+      ]
+    ],
+    "accuracy": 0.99,
+    "forgetting": 0.0,
+    "bwt": 0.0,
+    "current_accuracy": 0.99
+  },
+  {
+    "task": 2,
+    "scores": [
+      0.22,
+      0.66
+    ],
+    "losses": [
+      1.3514646546045939,
+      0.9393761157989502
+    ],
+    "max_grad_norms": [
+      2.0515055656433105,
+      1.382146954536438
+    ],
+    "train_count": 300,
+    "train_seconds": 0.15327930000057677,
+    "optimizer_bytes": 940088,
+    "gpu_peak_bytes": 0,
+    "memory": {
+      "counts": {},
+      "priorities": [],
+      "items": 0,
+      "bytes": 0,
+      "breakdown": {}
+    },
+    "teacher_bytes": 0,
+    "regularizer_bytes": 0,
+    "prototype_bytes": 0,
+    "total_bytes": 0,
+    "model_bytes": 470032,
+    "replay_seconds": 0.0,
+    "replayed": 0,
+    "class_accuracy": {
+      "0": 0.0,
+      "1": 0.44,
+      "2": 0.32,
+      "3": 1.0
+    },
+    "macro_f1": 0.3919144272917858,
+    "latency_ms": 0.008943000002545887,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        100
+      ],
+      [
+        0,
+        44,
+        0,
+        56
+      ],
+      [
+        0,
+        0,
+        32,
+        68
+      ],
+      [
+        0,
+        0,
+        0,
+        100
+      ]
+    ],
+    "accuracy": 0.44,
+    "forgetting": 0.77,
+    "bwt": -0.77,
+    "current_accuracy": 0.66
+  },
+  {
+    "task": 3,
+    "scores": [
+      0.0,
+      0.16,
+      0.785
+    ],
+    "losses": [
+      2.248654205004374,
+      1.4298872407277425
+    ],
+    "max_grad_norms": [
+      6.817485332489014,
+      5.007424354553223
+    ],
+    "train_count": 300,
+    "train_seconds": 0.08163210000202525,
+    "optimizer_bytes": 942152,
+    "gpu_peak_bytes": 0,
+    "memory": {
+      "counts": {},
+      "priorities": [],
+      "items": 0,
+      "bytes": 0,
+      "breakdown": {}
+    },
+    "teacher_bytes": 0,
+    "regularizer_bytes": 0,
+    "prototype_bytes": 0,
+    "total_bytes": 0,
+    "model_bytes": 471064,
+    "replay_seconds": 0.0,
+    "replayed": 0,
+    "class_accuracy": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.01,
+      "3": 0.31,
+      "4": 0.91,
+      "5": 0.66
+    },
+    "macro_f1": 0.22043594939083389,
+    "latency_ms": 0.005985333324739865,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        99
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        100,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        83,
+        16
+      ],
+      [
+        0,
+        0,
+        0,
+        31,
+        60,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        91,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        34,
+        66
+      ]
+    ],
+    "accuracy": 0.315,
+    "forgetting": 0.745,
+    "bwt": -0.745,
+    "current_accuracy": 0.785
+  },
+  {
+    "task": 4,
+    "scores": [
+      0.0,
+      0.0,
+      0.82,
+      0.0
+    ],
+    "losses": [
+      2.56800981203715,
+      2.1645314502716064
+    ],
+    "max_grad_norms": [
+      6.164096832275391,
+      5.529541492462158
+    ],
+    "train_count": 300,
+    "train_seconds": 0.09173730000111391,
+    "optimizer_bytes": 944216,
+    "gpu_peak_bytes": 0,
+    "memory": {
+      "counts": {},
+      "priorities": [],
+      "items": 0,
+      "bytes": 0,
+      "breakdown": {}
+    },
+    "teacher_bytes": 0,
+    "regularizer_bytes": 0,
+    "prototype_bytes": 0,
+    "total_bytes": 0,
+    "model_bytes": 472096,
+    "replay_seconds": 0.0,
+    "replayed": 0,
+    "class_accuracy": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.69,
+      "5": 0.95,
+      "6": 0.0,
+      "7": 0.0
+    },
+    "macro_f1": 0.08151344841429145,
+    "latency_ms": 0.007109249995664868,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        96,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        52,
+        48,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        84,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        69,
+        31,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        95,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        53,
+        47,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        11,
+        89,
+        0,
+        0
+      ]
+    ],
+    "accuracy": 0.205,
+    "forgetting": 0.5383333333333333,
+    "bwt": -0.5383333333333333,
+    "current_accuracy": 0.0
+  },
+  {
+    "task": 5,
+    "scores": [
+      0.0,
+      0.0,
+      0.59,
+      0.28,
+      0.0
+    ],
+    "losses": [
+      2.7723598003387453,
+      2.582793394724528
+    ],
+    "max_grad_norms": [
+      6.299701690673828,
+      6.026416778564453
+    ],
+    "train_count": 300,
+    "train_seconds": 0.08959580000009737,
+    "optimizer_bytes": 946280,
+    "gpu_peak_bytes": 0,
+    "memory": {
+      "counts": {},
+      "priorities": [],
+      "items": 0,
+      "bytes": 0,
+      "breakdown": {}
+    },
+    "teacher_bytes": 0,
+    "regularizer_bytes": 0,
+    "prototype_bytes": 0,
+    "total_bytes": 0,
+    "model_bytes": 473128,
+    "replay_seconds": 0.0,
+    "replayed": 0,
+    "class_accuracy": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.2,
+      "5": 0.98,
+      "6": 0.0,
+      "7": 0.56,
+      "8": 0.0,
+      "9": 0.0
+    },
+    "macro_f1": 0.07645147386495607,
+    "latency_ms": 0.007219699997222051,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        93,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        81,
+        5,
+        0,
+        14,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        48,
+        0,
+        42,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        36,
+        10,
+        0,
+        54,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        20,
+        20,
+        0,
+        60,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        98,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        24,
+        58,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        40,
+        0,
+        56,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        52,
+        20,
+        0,
+        28,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        54,
+        9,
+        0,
+        37,
+        0,
+        0
+      ]
+    ],
+    "accuracy": 0.174,
+    "forgetting": 0.39999999999999997,
+    "bwt": -0.39125,
+    "current_accuracy": 0.0
+  }
+]

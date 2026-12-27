@@ -1,0 +1,35 @@
+{
+  "algorithm_comparison": [
+    "mnist-afamr-17-732ca94fb88e",
+    "mnist-agem-17-b527fe87c476",
+    "mnist-derpp-17-c5b31f40058d",
+    "mnist-er-17-f86ae19fdbd2",
+    "mnist-ewc-17-6f1e7f80c15e",
+    "mnist-finetune-17-534c25225c09",
+    "mnist-icarl-17-7a6a903c81cc",
+    "mnist-joint-17-ee2f19952636",
+    "mnist-lwf-17-cda932456dc3"
+  ],
+  "training_time": [
+    "mnist-afamr-17-732ca94fb88e",
+    "mnist-agem-17-b527fe87c476",
+    "mnist-derpp-17-c5b31f40058d",
+    "mnist-er-17-f86ae19fdbd2",
+    "mnist-ewc-17-6f1e7f80c15e",
+    "mnist-finetune-17-534c25225c09",
+    "mnist-icarl-17-7a6a903c81cc",
+    "mnist-joint-17-ee2f19952636",
+    "mnist-lwf-17-cda932456dc3"
+  ],
+  "memory_accuracy": [
+    "mnist-afamr-17-732ca94fb88e",
+    "mnist-agem-17-b527fe87c476",
+    "mnist-derpp-17-c5b31f40058d",
+    "mnist-er-17-f86ae19fdbd2",
+    "mnist-ewc-17-6f1e7f80c15e",
+    "mnist-finetune-17-534c25225c09",
+    "mnist-icarl-17-7a6a903c81cc",
+    "mnist-joint-17-ee2f19952636",
+    "mnist-lwf-17-cda932456dc3"
+  ]
+}

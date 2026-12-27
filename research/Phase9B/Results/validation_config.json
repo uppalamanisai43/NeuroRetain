@@ -1,0 +1,39 @@
+{
+    "dataset": "CIFAR10",
+    "architecture": "ResNet18",
+    "seeds": [
+        42,
+        123,
+        456,
+        789,
+        1024
+    ],
+    "methods": [
+        "ER",
+        "AFAMR_V2_Pilot",
+        "AFAMR_V3"
+    ],
+    "pilot_configuration": {
+        "seed": 42,
+        "epochs": 5,
+        "batch": 128,
+        "replay": 64,
+        "capacity": 500,
+        "lr": 0.03,
+        "temperature": 2.0,
+        "methods": [
+            "ER",
+            "AFAMR_V2_Pilot",
+            "AFAMR_V3"
+        ],
+        "kd_weight": 1.0,
+        "feature_weight": 0.5,
+        "replay_weight": 0.5,
+        "version": 1
+    },
+    "total_experiments": 15,
+    "pilot_seed_reused": 42,
+    "evaluation_split": "validation",
+    "statistical_test": "paired t-test",
+    "correction": "Bonferroni across six tests"
+}

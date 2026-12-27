@@ -1,0 +1,39 @@
+{
+    "dataset": "CIFAR100",
+    "evaluation": "validation_only",
+    "methods": [
+        "AFAMR_Dynamic",
+        "Uniform_Dynamic"
+    ],
+    "strategies": [
+        "Original",
+        "Bias_Correction",
+        "Balanced_Classifier",
+        "Combined"
+    ],
+    "seeds": [
+        42,
+        123,
+        456,
+        789,
+        1024
+    ],
+    "noise_levels": [
+        0,
+        20,
+        40
+    ],
+    "memory": 500,
+    "training_epochs": 5,
+    "classifier_epochs": 20,
+    "classifier_lr": 0.01,
+    "classifier_batch": 100,
+    "bias_shift": 1.5040773967762742,
+    "dynamic_replay": true,
+    "augmentation": true,
+    "knowledge_distillation": true,
+    "noise_source": "Phase11B",
+    "classifier_labels": "observed_training_labels",
+    "source_sha256": "a88790219e334fcb74b0811332ff55664e98b8232b401d44cb901ace0392edea",
+    "version": 1
+}

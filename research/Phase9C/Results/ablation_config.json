@@ -1,0 +1,40 @@
+{
+    "dataset": "CIFAR10",
+    "architecture": "ResNet18",
+    "seeds": [
+        42,
+        123,
+        456,
+        789,
+        1024
+    ],
+    "epochs": 5,
+    "batch_size": 128,
+    "replay_size": 64,
+    "memory_capacity": 500,
+    "learning_rate": 0.03,
+    "temperature": 2.0,
+    "kd_weight": 1.0,
+    "feature_weight": 0.5,
+    "replay_weight": 0.5,
+    "variants": {
+        "V3_No_Feature": {
+            "adaptive": true,
+            "kd": true,
+            "feature": false
+        },
+        "V3_No_KD": {
+            "adaptive": true,
+            "kd": false,
+            "feature": true
+        },
+        "Uniform_Both": {
+            "adaptive": false,
+            "kd": true,
+            "feature": true
+        }
+    },
+    "original_source_sha256": "f77b05f24c81e6fbec1511bde919355bc89888c60da12035d8b9a156a01f7ac9",
+    "evaluation": "validation",
+    "version": 1
+}

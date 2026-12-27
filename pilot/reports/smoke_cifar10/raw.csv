@@ -1,0 +1,2 @@
+run,protocol,seed,dataset,model,tasks,algorithm,capacity,ablation,noise,byte_budget,accuracy,current_accuracy,forgetting,bwt,macro_f1,latency_ms,train_seconds,replay_seconds,items,replay_bytes,total_bytes,model_bytes,gpu_peak_bytes
+cifar10-afamr-17-255b50411f0c,8a9b02a8899d,17,cifar10,cnn,5,afamr,100,full,0.2,,0.1,0.0,0.25,-0.25,0.01818181818181818,1.0386783999856561,3.0660904000033042,2.0422363999932713,100,312400,312400,156584,0

@@ -1,0 +1,32 @@
+{
+    "dataset": "CIFAR100",
+    "evaluation": "validation_only",
+    "seeds": [
+        42,
+        123,
+        456,
+        789,
+        1024
+    ],
+    "methods": [
+        "AFAMR_Dynamic",
+        "Uniform_Dynamic"
+    ],
+    "strategies": [
+        "Original",
+        "Bias_Correction",
+        "Balanced_Classifier",
+        "Combined"
+    ],
+    "memory_capacity": 500,
+    "training_epochs": 5,
+    "classifier_epochs": 20,
+    "classifier_lr": 0.01,
+    "classifier_batch_size": 100,
+    "bias_shift": 1.5040773967762742,
+    "dynamic_replay": true,
+    "replay_augmentation": true,
+    "knowledge_distillation": true,
+    "source_sha256": "b037ba0a7c79eec9d9acf20eadadb5c823a701cd17a2a21b2a376b02890542e8",
+    "version": 1
+}

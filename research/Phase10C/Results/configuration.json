@@ -1,0 +1,34 @@
+{
+    "dataset": "CIFAR100",
+    "architecture": "ResNet18",
+    "seeds": [
+        42,
+        123,
+        456,
+        789,
+        1024
+    ],
+    "methods": [
+        "ER",
+        "Uniform_KD",
+        "AFAMR_KD",
+        "DERpp_Adapted"
+    ],
+    "tasks": 10,
+    "classes_per_task": 10,
+    "epochs": 5,
+    "batch_size": 128,
+    "replay_size": 64,
+    "memory_capacity": 500,
+    "learning_rate": 0.03,
+    "der_alpha": 0.5,
+    "der_beta": 0.5,
+    "gradient_clipping": 5.0,
+    "stored_logits": 100,
+    "logit_dtype": "float32",
+    "extra_logit_storage_KiB": 195.3125,
+    "storage_protocol": "task_boundary",
+    "evaluation": "validation",
+    "source_sha256": "429947f85311e9a1d08633863a327cd028cc322308d426687e12d3e02ef879aa",
+    "version": 1
+}

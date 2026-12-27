@@ -1,0 +1,44 @@
+{
+    "Full_AFAMR": {
+        "forgetting": true,
+        "difficulty": true,
+        "reliability": true,
+        "stability": true,
+        "balancing": true
+    },
+    "No_Forgetting": {
+        "forgetting": false,
+        "difficulty": true,
+        "reliability": true,
+        "stability": true,
+        "balancing": true
+    },
+    "No_Difficulty": {
+        "forgetting": true,
+        "difficulty": false,
+        "reliability": true,
+        "stability": true,
+        "balancing": true
+    },
+    "No_Reliability": {
+        "forgetting": true,
+        "difficulty": true,
+        "reliability": false,
+        "stability": true,
+        "balancing": true
+    },
+    "No_Stability": {
+        "forgetting": true,
+        "difficulty": true,
+        "reliability": true,
+        "stability": false,
+        "balancing": true
+    },
+    "No_Balancing": {
+        "forgetting": true,
+        "difficulty": true,
+        "reliability": true,
+        "stability": true,
+        "balancing": false
+    }
+}
