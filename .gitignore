@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/
+runs/
+mlruns/
+mlartifacts/
+mlflow.db
+comparison/
+.ipynb_checkpoints/
+*.tmp
+
+# Local credentials, training data and checkpoints
+.env
+.env.*
+*.pem
+*.key
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+.DS_Store
+
+# Keep manuscript drafts local
+paper/
+*.tex
+*.pdf
+*.docx
