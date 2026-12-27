@@ -1,0 +1,6 @@
+base: mnist_full.yaml
+fixed: {figures: false}
+grid:
+  seed: [17, 23, 41]
+  algorithm: [er, derpp, afamr]
+  capacity: [100, 200, 500, 1000, 2000, 5000]

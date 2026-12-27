@@ -1,0 +1,15 @@
+dataset: cifar100
+model: resnet18
+tasks: 10
+epochs: 40
+seed: 17
+batch_size: 64
+augment: true
+crop_padding: 4
+optimizer: sgd
+lr: 0.05
+momentum: 0.9
+weight_decay: 0.0005
+capacity: 2000
+replay_batch: 32
+algorithm: afamr

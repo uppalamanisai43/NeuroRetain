@@ -1,0 +1,9 @@
+dataset: fashion_mnist
+model: cnn
+tasks: 5
+epochs: 5
+seed: 17
+batch_size: 64
+augment: true
+capacity: 500
+algorithm: afamr

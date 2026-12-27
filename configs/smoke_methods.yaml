@@ -1,0 +1,11 @@
+base: mnist.yaml
+fixed:
+  figures: false
+  train_per_class: 150
+  test_per_class: 100
+  capacity: 100
+  epochs: 2
+  seed: 17
+  fisher_samples: 32
+grid:
+  algorithm: [finetune, er, afamr, ewc, derpp, lwf, joint, agem, icarl]

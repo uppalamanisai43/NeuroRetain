@@ -1,0 +1,12 @@
+base: mnist.yaml
+fixed:
+  algorithm: afamr
+  figures: false
+  train_per_class: 150
+  test_per_class: 100
+  capacity: 100
+  epochs: 2
+  noise: 0.2
+  seed: 17
+grid:
+  ablation: [full, no_forgetting, no_reliability, no_diversity, no_stability]

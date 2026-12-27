@@ -1,0 +1,9 @@
+base: mnist_full.yaml
+fixed:
+  capacity: 5000
+  figures: false
+  kd_weight: 0.0
+grid:
+  algorithm: [er, derpp, afamr]
+  seed: [17, 23, 41]
+  byte_budget: [158400, 396000, 792000]

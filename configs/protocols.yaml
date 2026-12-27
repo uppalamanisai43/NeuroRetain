@@ -1,0 +1,7 @@
+base: mnist.yaml
+fixed: {figures: false}
+grid:
+  seed: [17, 23, 41]
+  tasks: [2, 5]
+  order_seed: [5, 101]
+  algorithm: [finetune, er, ewc, derpp, lwf, afamr, joint, agem, icarl]

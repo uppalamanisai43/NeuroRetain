@@ -1,0 +1,12 @@
+# Three seeds on a small real MNIST stream. Matched clean and noisy conditions.
+base: mnist.yaml
+fixed:
+  figures: false
+  train_per_class: 150
+  test_per_class: 100
+  epochs: 2
+  capacity: 100
+grid:
+  algorithm: [er, afamr]
+  noise: [0.0, 0.2]
+  seed: [17, 23, 41]

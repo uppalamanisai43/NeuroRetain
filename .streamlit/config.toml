@@ -1,0 +1,30 @@
+# Local, offline variation on Streamlit's shadcn theme.
+[theme]
+base = "light"
+primaryColor = "#00746E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6F9"
+codeBackgroundColor = "#F2F6F9"
+textColor = "#172B44"
+linkColor = "#00746E"
+borderColor = "#D7E2E9"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+baseFontSize = 15
+headingFontSizes = ["32px", "24px", "20px", "17px", "15px", "13px"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+chartCategoricalColors = ["#007D79", "#5949B4", "#B04E26", "#1765A1", "#AE3772"]
+dataframeHeaderBackgroundColor = "#F2F6F9"
+dataframeBorderColor = "#D7E2E9"
+
+[theme.sidebar]
+backgroundColor = "#F2F6F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172B44"
+borderColor = "#D7E2E9"
+primaryColor = "#00746E"
+
+[browser]
+gatherUsageStats = false

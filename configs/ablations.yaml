@@ -1,0 +1,6 @@
+base: mnist.yaml
+fixed: {algorithm: afamr, figures: false, noise: 0.2, kd_weight: 0.5}
+grid:
+  seed: [17, 23, 41]
+  ablation: [full, no_forgetting, no_stability, no_diversity, no_reliability,
+             no_exploration, no_balance, no_distillation, uniform_replay]

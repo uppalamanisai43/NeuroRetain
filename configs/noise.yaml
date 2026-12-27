@@ -1,0 +1,6 @@
+base: mnist_full.yaml
+fixed: {figures: false}
+grid:
+  algorithm: [finetune, er, afamr]
+  noise: [0.0, 0.1, 0.2, 0.3, 0.4]
+  seed: [17, 23, 41]

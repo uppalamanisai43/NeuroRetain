@@ -1,0 +1,14 @@
+base: cifar10.yaml
+fixed:
+  model: cnn
+  epochs: 1
+  train_per_class: 50
+  test_per_class: 25
+  capacity: 100
+  hidden: 32
+  device: cpu
+  amp: false
+  noise: 0.2
+  download: false
+grid:
+  algorithm: [afamr]

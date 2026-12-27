@@ -1,0 +1,14 @@
+dataset: mnist
+model: mlp
+tasks: 5
+seed: 17
+train_per_class: null
+test_per_class: null
+val_fraction: 0.1
+capacity: 500
+epochs: 5
+replay_batch: 32
+batch_size: 64
+algorithm: afamr
+device: auto
+amp: true

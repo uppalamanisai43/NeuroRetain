@@ -1,0 +1,15 @@
+# Reproducible first-stage study on a stratified subset.
+dataset: mnist
+model: mlp
+seed: 17
+tasks: 5
+train_per_class: 500
+test_per_class: 200
+epochs: 3
+batch_size: 64
+capacity: 200
+replay_batch: 32
+device: cpu
+amp: false
+threads: 2
+algorithm: afamr

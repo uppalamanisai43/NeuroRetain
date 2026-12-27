@@ -1,0 +1,15 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    volumes:
+      - ./runs:/app/runs
+      - ./data:/app/data
+  api:
+    build: .
+    command: python -m uvicorn neuroretain.api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./runs:/app/runs
